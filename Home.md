@@ -27,8 +27,9 @@ Depending on the size of the repository, it can take a couple minutes for the in
 1. Ensure your stash server has a minimum of Git 1.7.10 installed.  Check by running `git --version`.
 
 2. Double check the remote url and credentials are correct.  You can try manually running the git command from the stash repository directory to confirm the url and credentials are correct.  Here is an example with a https remote repository url:
-`git push --prune https://username:password@github.com/englishtown/stash-hook-mirror.git +refs/heads/*:refs/heads/* +refs/tags/*:refs/tags/*`
-
+```shell
+git push --prune https://username:password@github.com/englishtown/stash-hook-mirror.git +refs/heads/*:refs/heads/* +refs/tags/*:refs/tags/*
+```
 If using ssh, ensure your private key is installed for the user stash runs under.
 
 3. Check the stash logs, errors and warnings should be logged by default.  Search for _com.englishtown_ in the logs ($STASH_HOME/logs/)
