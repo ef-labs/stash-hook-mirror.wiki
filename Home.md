@@ -18,7 +18,7 @@ To configure the hook, click the _Mirror Hook_ text (or the pencil icon).
 2. Click the _Enable_ Button
 
 
-To add additional remote mirrors, click the _Add Mirror_ button.  To remove a remote mirror, click the _Remove_ button next the mirror url you want removed.
+To add additional remote mirrors, click the _Add Mirror_ button.  To remove a remote mirror, click the _Remove_ button next to the mirror url you want removed.
 
 
 ## Trouble Shooting
