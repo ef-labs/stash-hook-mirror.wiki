@@ -1,3 +1,34 @@
 To enable the Repository Mirror Plugin for a repository, navigate to the repository's settings page and select Hooks: https://stash.yourdomain.com/projects/YOUR_PROJECT/repos/YOUR_REPO/settings/hooks
 
-Click the Mirror Hook text (or the pencil icon) to configure the hook.
+[[Settings-Hooks-Screen-Shot.png]]
+
+To configure the hook, click the _Mirror Hook_ text (or the pencil icon).
+
+[[Config-Form.png]]
+
+
+### Remote HTTP(S) Repository
+1. Enter the http(s) url of the remote repository.  Do not include the user name.  Ex. https://github.com/englishtown/stash-hook-mirror.git
+2. Enter the user name
+3. Enter the password (this will be stored encrypted)
+4. Click the _Enable_ Button
+
+### Remote SSH Repository
+1. Enter the ssh url of the remote repository.  Ex. ssh://git@stash.yourdomain.com:7999/YOUR_PROJECT/YOUR_REPO.git
+2. Click the _Enable_ Button
+
+
+To add additional remote mirrors, click the _Add Mirror_ button.  To remove a remote mirror, click the _Remove_ button next the mirror url you want removed.
+
+
+## Trouble Shooting
+Depending on the size of the repository, it can take a couple minutes for the initial mirroring to complete.  If the commits do not appear on the remote check the following:
+
+1. Ensure your stash server has a minimum of Git 1.7.10 installed.  Check by running `git --version`.
+
+2. Double check the remote url and credentials are correct.  You can try manually running the git command from the stash repository directory to confirm the url and credentials are correct.  Here is an example with a https remote repository url:
+`git push --prune https://username:password@github.com/englishtown/stash-hook-mirror.git +refs/heads/*:refs/heads/* +refs/tags/*:refs/tags/*`
+
+If using ssh, ensure your private key is installed for the user stash runs under.
+
+3. Check the stash logs, errors and warnings should be logged by default.  Search for _com.englishtown_ in the logs ($STASH_HOME/logs/)
