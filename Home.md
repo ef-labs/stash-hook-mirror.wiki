@@ -34,4 +34,4 @@ If using ssh, ensure your private key is installed for the user stash runs under
 
 3. Check the stash logs, errors and warnings should be logged by default.  Search for _com.englishtown_ in the logs ($STASH_HOME/logs/)
 
-4. Mirroring to a non-bare remote repository can be achieved following the instructions [here](Mirror-To-Non-Bare-Remote-Repo).
+4. Mirroring to a non-bare remote repository can be achieved following the instructions [here](wiki/Mirror-To-Non-Bare-Remote-Repo).
