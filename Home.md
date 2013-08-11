@@ -7,14 +7,14 @@ To configure the hook, click the _Mirror Hook_ text (or the pencil icon).
 [[Config-Form.png]]
 
 
-### Remote HTTP(S) Repository
+### Remote Repository via HTTP(S)
 1. Enter the http(s) url of the remote repository.  Do not include the user name.  Ex. https://github.com/englishtown/stash-hook-mirror.git
 2. Enter the user name
 3. Enter the password (this will be stored encrypted)
 4. Click the _Enable_ Button
 
-### Remote SSH Repository
-1. Enter the ssh url of the remote repository.  Ex. ssh://git@stash.yourdomain.com:7999/YOUR_PROJECT/YOUR_REPO.git
+### Remote Repository via SSH/GIT/FILE
+1. Enter the url of the remote repository.  Ex. git@github.com:englishtown/stash-hook-mirror.git or file:///path/to/repo
 2. Click the _Enable_ Button
 
 
@@ -33,3 +33,5 @@ git push --prune https://username:password@github.com/englishtown/stash-hook-mir
 If using ssh, ensure your private key is installed for the user stash runs under.
 
 3. Check the stash logs, errors and warnings should be logged by default.  Search for _com.englishtown_ in the logs ($STASH_HOME/logs/)
+
+4. Mirroring to a non-bare remote repository can be achieved following the instructions [here](Mirror-To-Non-Bare-Remote-Repo).
