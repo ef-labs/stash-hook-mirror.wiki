@@ -33,7 +33,7 @@ error: failed to push some refs to 'file:///Users/adriangonzalez/git/stash/test/
 ```
 
 
-If you need to have a non-bare remote repository, it is possible with the following steps:
+If you need to have a non-bare remote repository, it is possible with the following steps on the remote machine:
 
 1. Set receive.denyCurrentBranch = ignore:
 ```shell
