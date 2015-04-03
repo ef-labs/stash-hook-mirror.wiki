@@ -21,7 +21,7 @@ To configure the hook, click the _Mirror Hook_ text (or the pencil icon).
 To add additional remote mirrors, click the _Add Mirror_ button.  To remove a remote mirror, click the _Remove_ button next to the mirror url you want removed.
 
 
-## Trouble Shooting
+## Troubleshooting
 Depending on the size of the repository, it can take a couple minutes for the initial mirroring to complete.  If the commits do not appear on the remote check the following:
 
 1. Ensure your stash server has a minimum of Git 1.7.10 installed.  Check by running `git --version`.
