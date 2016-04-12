@@ -34,6 +34,6 @@ If using ssh, ensure your private key is installed for the user stash runs under
 
 1. You may need to accept the ssh fingerprint of the remote server before you can begin mirroring.
 
-2. Check the stash logs, errors and warnings should be logged by default.  Search for _com.englishtown_ in the logs ($STASH_HOME/logs/)
+2. Check the stash logs, errors and warnings should be logged by default.  Search for _com.englishtown_ in the logs ($STASH_HOME/logs/). For Bitbucket, check $STASH_HOME/log and atlassian-bitbucket.log or the timed versions of it.
 
 3. Mirroring to a non-bare remote repository can be achieved following the instructions [here](wiki/Mirror-To-Non-Bare-Remote-Repo).
