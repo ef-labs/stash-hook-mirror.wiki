@@ -18,7 +18,8 @@ To configure the hook, click the _Mirror Hook_ text (or the pencil icon).
 2. Click the _Enable_ Button
 3. Under the user that BitBucket runs other, you may need to add the following to your ~/.ssh/config for github.com to disable host key verification. Another alternative is to perform a successful connection manually (via command-line) to github.com so that ~/.ssh/known_hosts is correctly populated prior to running the hook:
 
-```Host github.com
+```
+Host github.com
         Hostname github.com
         StrictHostKeyChecking no
         CheckHostIP no
