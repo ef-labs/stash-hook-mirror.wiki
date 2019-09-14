@@ -16,7 +16,14 @@ To configure the hook, click the _Mirror Hook_ text (or the pencil icon).
 ### Remote Repository via SSH/GIT/FILE
 1. Enter the url of the remote repository.  Ex. git@github.com:englishtown/stash-hook-mirror.git or file:///path/to/repo
 2. Click the _Enable_ Button
+3. Under the user that BitBucket runs other, you may need to add the following to your ~/.ssh/config for github.com to disable host key verification. Another alternative is to perform a successful connection manually (via command-line) to github.com so that ~/.ssh/known_hosts is correctly populated prior to running the hook:
 
+```Host github.com
+        Hostname github.com
+        StrictHostKeyChecking no
+        CheckHostIP no
+```
+This is a solution to a `CommandFailedException` due to `Host key verification failed`.
 
 To add additional remote mirrors, click the _Add Mirror_ button.  To remove a remote mirror, click the _Remove_ button next to the mirror url you want removed.
 
